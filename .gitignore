@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter-local/
+
+# Служебные папки и настройки редакторов
+/.github/
+.idea/
+.vscode/
+.vs/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ТЗ, список группы и временные файлы Office
+~$*
+Список ИИ*.csv
+Лабораторные работы 1-5*.docx
